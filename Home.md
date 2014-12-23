@@ -3,5 +3,5 @@
 [Filter nodes](https://github.com/Crzyrndm/FilterExtension/wiki/Filter-Nodes)  
 [Check nodes](https://github.com/Crzyrndm/FilterExtension/wiki/Check-Nodes)
   
-Check Types  
-Custom Filters
+[Check Types](https://github.com/Crzyrndm/FilterExtension/wiki/Check-Types)  
+[Custom Filters]()
