@@ -17,4 +17,4 @@ Key: "manufacturer"
 Matches to a part manufacturer. This requires an exact match
 
 Key: "custom"  
-Use a comparison method defined internally. Available checks can be found here (link to be added)
+Use a comparison method defined internally. Available checks can be found [here](https://github.com/Crzyrndm/FilterExtension/wiki/Custom-Filters)
