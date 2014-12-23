@@ -3,7 +3,7 @@ Category nodes define a new category that can hold subcategories. Categories the
 Key: "title"  
 sets the displayed name of a category
 
-Key: "icon"
+Key: "icon"  
 the name of the icon to be used to represent the category
 
 Key: "colour"  
