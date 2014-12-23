@@ -1,4 +1,6 @@
-All Icons must be housed inside a folder with the name "filterIcon" (sub-folders allowed). To manually load an icon, you only need to specify it's name (NO extension, NO folder path).
+All Icons must be less than 40 pixels high and wide.
+
+To manually load an icon, you only need to specify it's name (NO extension, NO folder path).
 
 You can define two state icons by including a second icon which has the same name as the first with "_selected" appended to it (eg. Xenon Gas and Xenon Gas_selected)
 
