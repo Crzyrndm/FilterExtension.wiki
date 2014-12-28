@@ -14,4 +14,4 @@ Key: "type"
 As of v1.4, type is used to auto-generate certain subcategories. The only supported type currently is "mod" which generates the stock Filter by Function sub-categories for a list of mods
 
 Key: "value"  
-For the mod type, this specifies the folders that are to be included in the procedural sub-categories
+For the mod type, this specifies the folders that are to be included in the procedural sub-categories. Seperate multiple values using comma's (modFolder1, ModFolder2, etc.) to group mods together
