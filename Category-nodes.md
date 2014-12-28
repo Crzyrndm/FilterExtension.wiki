@@ -8,3 +8,10 @@ the name of the icon to be used to represent the category
 
 Key: "colour"  
 The colour to be used for the category. This is an ARGB or RGB colour defined in hexadecimal
+
+Optional keys  
+Key: "type"  
+As of v1.4, type is used to auto-generate certain subcategories. THe only supported type currently is "mod" which generates the standard Filter by Function sub-categories for a list of mods
+
+Key: "value"  
+For the mod type, this specifies the folders that are to be included in the procedural sub-categories
