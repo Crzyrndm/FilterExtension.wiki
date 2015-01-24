@@ -11,7 +11,7 @@ The colour to be used for the category. This is an ARGB or RGB colour defined in
 
 Optional keys  
 Key: "type"  
-As of v1.4, type is used to auto-generate certain subcategories. Type currently supports "mod" and "engine"
+type is an optional key used to auto-generate certain subcategories. Type currently supports "mod" and "engine"
 
 Key: "value"  
 For the "mod" type, this specifies the folders that are to be included in the procedural sub-categories. Seperate multiple values using comma's (modFolder1, ModFolder2, etc.) to group mods together
