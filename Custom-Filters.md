@@ -1,5 +1,3 @@
-There currently exists (as of v1.1) 6 custom checks:
-
 Value: "isEngine"  
 Returns true if the part contains a moduleEngine or moduleEngineFX
 
