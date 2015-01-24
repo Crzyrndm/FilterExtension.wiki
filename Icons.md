@@ -1,4 +1,4 @@
-All Icons must be less than 40 pixels high and wide.
+All Icons must be less than 40 and greater than 25 pixels high and wide (inclusive).
 
 To manually load an icon, you only need to specify it's name (NO extension, NO folder path).
 
