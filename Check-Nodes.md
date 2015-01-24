@@ -6,5 +6,8 @@ The category of check to be performed. As of 1.1, there are 8 valid types: modul
 Key: "value"  
 a string to perform the test against.
 
-Key: "pass"  
-boolean specifying whether a part should pass or fail the test for the check to return true. true is to pass the check, false is to fail the check.
+Key: "invert"  
+Optional boolean specifying whether the result of a check should be inverted. true inverts the result, false is used if not specified
+
+Key: "contains"  
+Optional boolean applicable only to module*, resource, propellant, and size type checks. Default is true, if false the check will return true if there is something NOT listed in the check contained by the part
