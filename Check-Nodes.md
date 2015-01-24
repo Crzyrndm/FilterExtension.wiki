@@ -1,10 +1,10 @@
 Check nodes specify a single pass/fail test for each part. They have 3 properties, the check type (name, module, etc.), the value to check against, and a boolean specifying whether a part should pass or fail this test for the Check to return true.
 
 Key: "type"  
-The category of check to be performed. As of 1.1, there are 8 valid types: moduleTitle, name, title, resource, tech, manufacturer and custom. More details can be found on the [Check Types page](https://github.com/Crzyrndm/FilterExtension/wiki/Check-Types).
+The category of check to be performed. More details can be found on the [Check Types page](https://github.com/Crzyrndm/FilterExtension/wiki/Check-Types).
 
 Key: "value"  
-a string to perform the test against.
+a string to perform the test against. Multiple values seperated by comma's will be treated as OR'd checks
 
 Key: "invert"  
 Optional boolean specifying whether the result of a check should be inverted. true inverts the result, false is used if not specified
