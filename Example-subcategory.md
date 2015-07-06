@@ -6,7 +6,7 @@ SUBCATEGORY
 	icon = Ablative_Shield
 	FILTER
 	{
-		// invert = false => default value doesn't need to be specified
+		// invert = false
 		CHECK
 		{
 			type = moduleName
