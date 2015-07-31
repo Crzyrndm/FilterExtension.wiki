@@ -15,7 +15,7 @@ CATEGORY
 		list = 4,Structural
 		list = 5,Aerodynamics
 		list = 6,Utility
-		list = 7,Science
+		list = 7,Science, dont template
 	}
 }
 ```
@@ -47,7 +47,7 @@ CATEGORY
 		list = 4,Structural
 		list = 5,Aerodynamics
 		list = 6,Utility
-		list = 7,Science
+		list = 7,Science, dont template // the "dont template" keyword excludes this subcategory from the category level filtering
 	}
 	
 	// Any Filter nodes found inside a category are applied prior to those in each subcategory, further limiting the parts that will show up
