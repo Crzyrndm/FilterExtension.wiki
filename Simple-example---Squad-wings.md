@@ -15,7 +15,7 @@ FILTER
     }
 }
 ```
-The second condition, that the parts are wings can also be done in several ways. Prior to KSP 1.0, a title check was used with the values "wing" and "fin". Since KSP 1.0 wings make use of the PartModule system so a much more robust check can be performed using that module
+The second condition, that the parts are wings can also be done in several ways. Prior to KSP 1.0, a title check was used with the values "wing" and "fin". Since KSP 1.0, wings make use of the PartModule system so a much more robust check can be performed using that module
 ```
 FILTER
 {
