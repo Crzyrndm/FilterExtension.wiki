@@ -16,3 +16,4 @@ FILTER
     }
 }
 ```
+All valid Check types are listed [HERE](https://github.com/Crzyrndm/FilterExtension/wiki/Check-Types)
