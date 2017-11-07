@@ -1,5 +1,4 @@
-# Localization
-[Localication](https://github.com/Crzyrndm/FilterExtension/wiki/Localization)
+
 # Config References
 * [Category](https://github.com/Crzyrndm/FilterExtension/wiki/Example-subcategory)
 * [Subcategory](https://github.com/Crzyrndm/FilterExtension/wiki/Example-subcategory)
