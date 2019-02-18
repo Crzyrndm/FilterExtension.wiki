@@ -7,4 +7,4 @@
 
 # Examples
 * [Simple example](https://github.com/Crzyrndm/FilterExtension/wiki/Simple-example--:-Squad-wings)
-* [A more advanced example](https://github.com/Crzyrndm/FilterExtension/wiki/Intermediate-Example--:-Some-optional-values)
+* [A more advanced example](https://github.com/Crzyrndm/FilterExtension/wiki/Intermediate-Example:Some-optional-values)
